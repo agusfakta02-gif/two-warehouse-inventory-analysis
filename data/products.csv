@@ -1,0 +1,53 @@
+sku,product_name,category,unit_cost,unit_price
+SKU-001,Ballpoint Pen Black,Writing,33000,39000
+SKU-002,Ballpoint Pen Blue,Writing,14500,18500
+SKU-003,Gel Pen 0.5,Writing,45000,54000
+SKU-004,Pencil 2B,Writing,15500,19000
+SKU-005,Mechanical Pencil,Writing,16500,22000
+SKU-006,Whiteboard Marker,Writing,21000,27000
+SKU-007,Permanent Marker,Writing,37000,44000
+SKU-008,Highlighter Set,Writing,26000,30500
+SKU-009,Notebook 38 Sheets,Paper,26500,29500
+SKU-010,Notebook 58 Sheets,Paper,26500,29000
+SKU-011,Copy Paper A4,Paper,41500,45500
+SKU-012,Copy Paper F4,Paper,27000,29500
+SKU-013,Sticky Notes,Paper,39500,42000
+SKU-014,Drawing Book A4,Paper,26500,29500
+SKU-015,Envelope Pack,Paper,31500,35000
+SKU-016,Index Cards,Paper,43000,46500
+SKU-017,Pencil Case Basic,School,43000,57500
+SKU-018,Pencil Case Premium,School,55500,78000
+SKU-019,Ruler 30 cm,School,40500,53000
+SKU-020,Geometry Set,School,18000,22500
+SKU-021,Eraser Box,School,58000,81000
+SKU-022,Sharpener Box,School,32500,44000
+SKU-023,Crayon 12 Colors,School,37500,52500
+SKU-024,Crayon 24 Colors,School,47000,61000
+SKU-025,Stapler Small,Office,22000,27500
+SKU-026,Stapler Large,Office,23000,30000
+SKU-027,Staples Box,Office,49000,63500
+SKU-028,Binder Clip Box,Office,23000,30000
+SKU-029,Lever Arch File,Office,48500,61500
+SKU-030,Document Folder,Office,79000,100000
+SKU-031,Calculator 12 Digit,Office,62000,76000
+SKU-032,Paper Cutter,Office,19500,23000
+SKU-033,Clear Tape,Adhesive,46500,57000
+SKU-034,Packing Tape,Adhesive,52000,66000
+SKU-035,Double Tape,Adhesive,21000,26000
+SKU-036,Glue Stick,Adhesive,44500,55000
+SKU-037,Liquid Glue,Adhesive,45500,54500
+SKU-038,Super Glue,Adhesive,22500,27000
+SKU-039,Refillable Lighter,Household,60000,71000
+SKU-040,Battery AA,Household,68500,81000
+SKU-041,Battery AAA,Household,84500,100500
+SKU-042,LED Bulb 9W,Household,50000,57000
+SKU-043,Extension Cord,Household,32000,38500
+SKU-044,Cutter Knife,Household,70500,82000
+SKU-045,Scissors,Household,35000,41000
+SKU-046,Flashlight,Household,75000,93000
+SKU-047,Gift Wrap Roll,Gift,34500,50500
+SKU-048,Gift Bag Small,Gift,17000,22500
+SKU-049,Gift Bag Large,Gift,11000,14000
+SKU-050,Greeting Card,Gift,15500,20500
+SKU-051,Ribbon Pack,Gift,33000,45000
+SKU-052,Photo Frame,Gift,38500,54000
